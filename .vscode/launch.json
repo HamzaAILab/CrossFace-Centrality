@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name":"CrossFace dashboard","type":"debugpy","request":"launch","program":"${workspaceFolder}/dashboard.py","console":"integratedTerminal"},
+    {"name":"Download verified networks","type":"debugpy","request":"launch","module":"src.dataset","console":"integratedTerminal"},
+    {"name":"Quick check on four networks","type":"debugpy","request":"launch","program":"${workspaceFolder}/reproduce.py","args":["--trials","10","--out","quick"],"console":"integratedTerminal"}
+  ]
+}

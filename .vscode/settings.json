@@ -1,0 +1,1 @@
+{"python.defaultInterpreterPath":"${workspaceFolder}/.venv","python.testing.pytestEnabled":true,"python.testing.pytestArgs":["test_dashboard.py","test_pipeline.py"]}
