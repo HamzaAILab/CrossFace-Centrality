@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the original research article when using this reconstruction."
+title: "CrossFace Centrality and local dashboard"
+type: software
+repository-code: https://github.com/HamzaAILab/CrossFace-Centrality
+authors:
+  - family-names: Ibrahim
+    given-names: Mohamed Hamza
+preferred-citation:
+  type: article
+  title: "Cross-Face Centrality: A New Measure for Identifying Key Nodes in Networks Based on Formal Concept Analysis"
+  authors:
+    - family-names: Ibrahim
+      given-names: Mohamed Hamza
+    - family-names: Missaoui
+      given-names: Rokia
+    - family-names: Vaillancourt
+      given-names: Jean
+  journal: IEEE Access
+  year: 2020
+  volume: 8
+  start: 206901
+  end: 206913
+  doi: 10.1109/ACCESS.2020.3038306
