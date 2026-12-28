@@ -44,8 +44,6 @@ Figures 1–5 below are cropped from the [original article](https://doi.org/10.1
 </tbody>
 </table>
 
-**Reproducibility.** This repository reconstructs the published method. The two toy examples match the paper using its display conventions. Independent extraction methods agree on the real networks, but none of the four computed Cross-Face top-five lists exactly matches Table 3. The [reproduction report](reference_results/REPORT.md) compares the rankings and explains the limits imposed by ties on Kendall’s τ-a. See the [methodology blueprint](BLUEPRINT.md) and [reproducibility notes](docs/REPRODUCIBILITY.md) for assumptions and commands.
-
 ## Running the Dashboard
 
 Install [Python 3.12](https://www.python.org/downloads/) and download or clone the repository.

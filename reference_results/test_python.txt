@@ -1,2 +1,0 @@
-CPython 3.12 • Linux • offline test suite
-9 passed, 1 warning in 6.09s
